@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Shield Container Clip -->
+    <group>
+        <clip-path
+            android:pathData="M34,26 h40 v30 c0,12 -20,20 -20,20 c0,0 -20,-8 -20,-20 z" />
+        
+        <!-- Tricolor Flag inside Shield -->
+        <path
+            android:fillColor="#0055A5"
+            android:pathData="M30,20 h15 v60 h-15 z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M45,20 h10 v60 h-10 z" />
+        <path
+            android:fillColor="#E70020"
+            android:pathData="M55,20 h25 v60 h-25 z" />
+            
+        <!-- Letter 'F' inside tricolor shield -->
+        <path
+            android:fillColor="#111827"
+            android:pathData="M46,36 h12 v4 h-8 v6 h7 v4 h-7 v10 h-4 z" />
+    </group>
+
+    <!-- Shield Border Outline -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="2.0"
+        android:fillColor="#00000000"
+        android:pathData="M34,26 h40 v30 c0,12 -20,20 -20,20 c0,0 -20,-8 -20,-20 z" />
+
+    <!-- Crown star representing CLB 7 elite level -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M54,14 L56,18 L60,18 L57,20 L58,24 L54,22 L50,24 L51,20 L48,18 L52,18 z" />
+</vector>

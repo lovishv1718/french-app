@@ -1,0 +1,6 @@
+{
+  "name": "FREX",
+  "description": "An elite French language coach exclusively engineered to prepare English-speaking learners to pass the CLB 7 French proficiency exam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
